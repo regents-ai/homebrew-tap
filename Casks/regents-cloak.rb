@@ -1,6 +1,6 @@
 cask "regents-cloak" do
-  version "0.10.8,774"
-  sha256 "e347af7ab298a4b02f27ec377821e06327a41e4d66517b5ddf7cbb5b1badb544"
+  version "0.11.1,1277"
+  sha256 "29ad7656a18ed749c34e84bc5ad1172629294ddf6d4f91245220d57c995f0804"
 
   url "https://github.com/regents-ai/cloak/releases/download/#{version.csv.first}-#{version.csv.second}/Regents-Cloak-#{version.csv.first}-#{version.csv.second}.dmg",
       verified: "github.com/regents-ai/cloak/"
